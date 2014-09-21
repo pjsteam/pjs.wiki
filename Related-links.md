@@ -16,3 +16,6 @@ http://www.khronos.org/registry/typedarray/specs/latest/
 ## ES Parallelization ideas
 * http://esdiscuss.org/notes/2014-04/TC39PJSApril2013.pdf
 * http://www.2ality.com/2013/12/paralleljs.html
+
+## Benchmarks samples
+* http://blogs.msdn.com/b/eternalcoding/archive/2012/09/20/using-web-workers-to-improve-performance-of-image-manipulation.aspx
