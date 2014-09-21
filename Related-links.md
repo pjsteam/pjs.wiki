@@ -1,0 +1,18 @@
+## Web Workers
+* http://www.html5rocks.com/en/tutorials/workers/basics/#toc-inlineworkers
+
+## Array Buffers and Typed Arrays
+* http://updates.html5rocks.com/2014/08/Easier-ArrayBuffer---String-conversion-with-the-Encoding-API
+http://www.khronos.org/registry/typedarray/specs/latest/
+
+## Web Workers and Array Buffers
+* http://developerblog.redhat.com/2014/05/20/communicating-large-objects-with-web-workers-in-javascript/
+* http://www.bytearray.org/?p=5607
+* http://www.w3.org/html/wg/drafts/html/master/infrastructure.html#transferable-objects
+
+## Browser parallelization support
+* http://wiki.whatwg.org/wiki/Navigator_HW_Concurrency
+
+## ES Parallelization ideas
+* http://esdiscuss.org/notes/2014-04/TC39PJSApril2013.pdf
+* http://www.2ality.com/2013/12/paralleljs.html
