@@ -3,4 +3,5 @@ Welcome to the pjs wiki!
 ## Table of Contents
 
 - Resources
-	- [Related links] (https://github.com/pjsteam/pjs/wiki/Related-links)
+	- [Links] (https://github.com/pjsteam/pjs/wiki/Related-links)
+	- [Videos] (https://github.com/pjsteam/pjs/wiki/Videos)
