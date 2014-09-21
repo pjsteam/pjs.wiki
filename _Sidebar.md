@@ -4,4 +4,5 @@
 
 ***
 -  Resources
-  - [[Related links]]
+  - [[Articles]]
+  - [[Videos]]
