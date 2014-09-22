@@ -5,3 +5,4 @@ Welcome to the pjs wiki!
 - Resources
 	- [[Articles]]
 	- [[Videos]]
+	- [[Projects]]
