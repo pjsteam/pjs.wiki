@@ -6,3 +6,4 @@
 -  Resources
   - [[Articles]]
   - [[Videos]]
+  - [[Projects]]
