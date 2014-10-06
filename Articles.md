@@ -5,6 +5,7 @@
 ## Array Buffers and Typed Arrays
 * http://updates.html5rocks.com/2014/08/Easier-ArrayBuffer---String-conversion-with-the-Encoding-API
 http://www.khronos.org/registry/typedarray/specs/latest/
+* https://code.google.com/p/v8/source/browse/branches/bleeding_edge/test/mjsunit/es6/typed-array-iterator.js?spec=svn22980&r=22980
 
 ## Web Workers and Array Buffers
 * http://developerblog.redhat.com/2014/05/20/communicating-large-objects-with-web-workers-in-javascript/
