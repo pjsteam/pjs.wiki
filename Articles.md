@@ -19,6 +19,7 @@ http://www.khronos.org/registry/typedarray/specs/latest/
 * http://esdiscuss.org/notes/2014-04/TC39PJSApril2013.pdf
 * http://www.2ality.com/2013/12/paralleljs.html
 * http://smallcultfollowing.com/babysteps/blog/2014/04/24/parallel-pipelines-for-js/
+* https://hacks.mozilla.org/2014/10/introducing-simd-js/
 
 ## Benchmarks samples
 * http://blogs.msdn.com/b/eternalcoding/archive/2012/09/20/using-web-workers-to-improve-performance-of-image-manipulation.aspx
