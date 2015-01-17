@@ -1,4 +1,5 @@
 ## Web Workers
+* [HTML Standard](https://html.spec.whatwg.org/multipage/workers.html)
 * http://www.html5rocks.com/en/tutorials/workers/basics/#toc-inlineworkers
 * [MSDN - Introduction to the HTML5 Web Workers: the JavaScript multithreading approach](http://blogs.msdn.com/b/davrous/archive/2011/07/15/introduction-to-the-html5-web-workers-the-javascript-multithreading-approach.aspx)
 * [Easier ArrayBuffer <-> String conversion with the Encoding API] (http://updates.html5rocks.com/2014/08/Easier-ArrayBuffer---String-conversion-with-the-Encoding-API)
