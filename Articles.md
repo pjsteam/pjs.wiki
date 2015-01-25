@@ -27,5 +27,9 @@ http://www.khronos.org/registry/typedarray/specs/latest/
 * http://smallcultfollowing.com/babysteps/blog/2014/04/24/parallel-pipelines-for-js/
 * https://hacks.mozilla.org/2014/10/introducing-simd-js/
 
+## Microbenchmarks
+* http://mrale.ph/blog/2014/02/23/the-black-cat-of-microbenchmarks.html
+* IRHidra [github](https://github.com/mraleph/irhydra) [tool](http://mrale.ph/irhydra/2)
+
 ## Benchmarks samples
 * http://blogs.msdn.com/b/eternalcoding/archive/2012/09/20/using-web-workers-to-improve-performance-of-image-manipulation.aspx
