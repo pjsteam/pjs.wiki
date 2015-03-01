@@ -17,6 +17,7 @@ http://www.khronos.org/registry/typedarray/specs/latest/
 * http://developerblog.redhat.com/2014/05/20/communicating-large-objects-with-web-workers-in-javascript/
 * http://www.bytearray.org/?p=5607
 * http://www.w3.org/html/wg/drafts/html/master/infrastructure.html#transferable-objects
+* https://blog.mozilla.org/javascript/2015/02/26/the-path-to-parallel-javascript/
 
 ## Browser parallelization support
 * http://wiki.whatwg.org/wiki/Navigator_HW_Concurrency
