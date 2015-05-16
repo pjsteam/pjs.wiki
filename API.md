@@ -39,7 +39,7 @@ Updates the global context with the keys from `ctx`. If a key already existed in
 
 __Parameters__
 * `done(err)` - the function invoked when the global context has been updated in all Web Workers.
-  * `err` - If an error ocurred, it contains the error message.
+  * `err` - If an error ocurred, it's a `WorkerError` instance that contains a message with more information.
 
 __Returns__
 
@@ -276,7 +276,7 @@ Executes all steps in the `Chain` asynchronously. When the result is available o
 
 __Parameters__
 * `done(err, result)` - the function invoked passing the `result` of the asynchronous computation when it is completed.
-  * `err` - If an error ocurred, it contains the error message.
+  * `err` - If an error ocurred, it's a `WorkerError` instance that contains a message with more information.
   * `result` - The result of the chain's asynchronous computation.
 
 __Returns__
