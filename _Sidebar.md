@@ -5,6 +5,7 @@
 - [[API]]
 - How Tos
   - [[Use scoped variables in pjs callbacks]]
+  - [[Decrease function transfer time]]
 
 ***
 -  Resources
