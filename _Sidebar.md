@@ -4,7 +4,7 @@
 
 - [[API]]
 - How Tos
-  - [[Using scoped variables in pjs callbacks]]
+  - [[Use scoped variables in pjs callbacks]]
 
 ***
 -  Resources
