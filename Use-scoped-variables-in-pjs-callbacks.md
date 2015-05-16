@@ -21,6 +21,8 @@ pjs.updateContext({
 });
 ```
 
+The [`pjs.updateContext`](https://github.com/pjsteam/pjs/wiki/API#pjsupdatecontextctx-done) call updates the global context and the [`WrappedTypedArray.prototype.filter`](https://github.com/pjsteam/pjs/wiki/API#wrappedtypedarrayprototypefilterpredicate-context) call provides the local context for the step.
+
 When executing each step in a chain, the local context is merged with the global context (neither is modified) into a separate object, which is the `ctx` argument that the function in the previous code snippet accepts. If the same key is present in both the global and local context, the one in the local context is the one that will be avaible. Given the following code snippet, the available `ctx` for each function is displayed in _Figure 1_:
 ```js
 var xs = new SharedUint8Array(4);
