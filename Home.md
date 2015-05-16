@@ -1,4 +1,4 @@
-This wiki s
+This wiki has the documentation for the p-j-s library.
 
 ## Table of contents
 - [[Complete API]]
