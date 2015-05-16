@@ -1,6 +1,6 @@
 # Navigation
 
-[Wiki Home](https://github.com/pjsteam/pjs/wiki)
+[Home](https://github.com/pjsteam/pjs/wiki)
 
 - [[API]]
 - How Tos
