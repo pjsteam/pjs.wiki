@@ -1,8 +1,9 @@
-Welcome to the pjs wiki!
+This wiki s
 
-## Table of Contents
-
-- Resources
+## Table of contents
+- [[Complete API]]
+- [[Using scoped variables in p-j-s callbacks]]
+- Resources related to library
 	- [[Articles]]
 	- [[Videos]]
 	- [[Projects]]
