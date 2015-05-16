@@ -34,6 +34,28 @@ __Example__
 pjs.terminate();
 ```
 
+### `pjs.updateContext(ctx, done)`
+Updates the global context with the keys from `ctx`. If a key already existed in the global context the value in `ctx` will be the new one. Once the context is updated or an error occurs, `done` is invoked.
+
+__Parameters__
+* `done(err)` - the function invoked when the global context has been updated in all Web Workers.
+  * `err` - If an error ocurred, it contains the error message.
+
+__Returns__
+
+Returns a `Promise` that is resolved when the global context has been updated in all Web Workers.
+
+__Example__
+```javascript
+return pjs.updateContext({
+  add: function (x) { return x + 2; },
+  max: 5
+}).then(function(err){
+  if (err) { /* handle it */}
+  // context has been updated
+});
+```
+
 <a name="wrapped_typed_array"></a>
 ### `WrappedTypedArray.prototype.map(mapper[, context])`
 Creates a new [`Chain`](#chain) whose first step is a `map` with the specified `mapper` and returns it.
