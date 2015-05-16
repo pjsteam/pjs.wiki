@@ -62,7 +62,7 @@ Creates a new [`Chain`](#chain) whose first step is a `map` with the specified `
 
 __Parameters__
 
-* `mapper(element[, context])` - the function to invoke for each element. Must return the mapped element.
+* `mapper(element[, context])` - the function to invoke for each element or a string with the key of a `Function` object that is will be part of the global context. Must return the mapped element.
 
 * `context` - optional. Object used as the context for this chain step.
 
@@ -97,7 +97,7 @@ Creates a new [`Chain`](#chain) whose first step is a `filter` with the specifie
 
 __Parameters__
 
-* `predicate(element[, context])` - the function to invoke for each element. Must return `true` (or a [_truthy_ value](http://www.sitepoint.com/javascript-truthy-falsy/)) if the element is to be included in the resulting `TypedArray`, otherwise `false` (or a non _truthy_ value).
+* `predicate(element[, context])` - the function to invoke for each element or a string with the key of a `Function` object that is will be part of the global context. Must return `true` (or a [_truthy_ value](http://www.sitepoint.com/javascript-truthy-falsy/)) if the element is to be included in the resulting `TypedArray`, otherwise `false` (or a non _truthy_ value).
 
 * `context` - optional. Object used as the context for this chain step.
 
@@ -129,7 +129,7 @@ Creates a new [`Chain`](#chain) whose first (and last) step is a `reduce` with t
 
 __Parameters__
 
-* `reducer(current, element[, context])` - the function to invoke for each element. Must return the resulting value.
+* `reducer(current, element[, context])` - the function to invoke for each element or a string with the key of a `Function` object that is will be part of the global context. Must return the resulting value.
   * `current` - the value of returned by `reducer` for the previous `element`. First time is initialized with `identity`.
   * `element` - the current `TypedArray` element.
   * `context` - optional. The union context from pjs' global context and chain's local context.
@@ -188,7 +188,7 @@ __Precondition__
 
 __Parameters__
 
-* `mapper(element[, context])` - the function to invoke for each element. Must return the mapped element.
+* `mapper(element[, context])` - the function to invoke for each element or a string with the key of a `Function` object that is will be part of the global context. Must return the mapped element.
 * `context` - optional. Value used as `mapper`'s `context` parameter which is previously merged with pjs' global context.
 
 __Returns__
@@ -217,7 +217,7 @@ __Precondition__
 
 __Parameters__
 
-* `predicate(element[, context])` - the function to invoke for each element. Must return `true` (or a [_truthy_ value](http://www.sitepoint.com/javascript-truthy-falsy/)) if the element is to be included in the resulting `TypedArray`, otherwise `false` (or a not _truthy_ value).
+* `predicate(element[, context])` - the function to invoke for each element or a string with the key of a `Function` object that is will be part of the global context. Must return `true` (or a [_truthy_ value](http://www.sitepoint.com/javascript-truthy-falsy/)) if the element is to be included in the resulting `TypedArray`, otherwise `false` (or a not _truthy_ value).
 * `context` - optional. Value used as `predicate`'s `context` parameter which is previously merged with pjs' global context.
 
 __Returns__
@@ -238,7 +238,7 @@ chain.filter(function(e){
 ```
 
 ### `Chain.prototype.reduce(reducer, seed[, identityReducer], identity[, context])`
-Adds a `reduce` step with the specified `seed` and `identity` to the `Chain`. Returns a new `Chain` instance.
+Adds a `reduce` step with the specified `seed` and `identity` to the `Chain` or a string with the key of a `Function` object that is will be part of the global context. Returns a new `Chain` instance.
 
 __Parameters__
 
