@@ -7,7 +7,7 @@
   - [[Use scoped variables in pjs callbacks]]
   - [[Decrease function transfer time]]
   - [[Chain operations]]
-
+  - [[Asynchronous seq calls]]
 ***
 -  Resources
   - [[Articles]]
