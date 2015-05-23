@@ -8,6 +8,7 @@
   - [[Decrease function transfer time]]
   - [[Chain operations]]
   - [[Asynchronous seq calls]]
+
 ***
 -  Resources
   - [[Articles]]
